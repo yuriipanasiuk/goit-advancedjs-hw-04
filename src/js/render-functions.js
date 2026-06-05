@@ -49,3 +49,11 @@ export const showLoader = () => {
 export const hideLoader = () => {
   refs.loader.classList.remove('isActive');
 };
+
+export const showLoadMoreButton = () => {
+  refs.loadMoreButton.classList.add('isActive');
+};
+
+export const hideLoadMoreButton = () => {
+  refs.loadMoreButton.classList.remove('isActive');
+};

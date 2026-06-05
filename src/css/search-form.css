@@ -42,6 +42,7 @@ button {
   background-color: #4e75ff;
   border: none;
 
+
   font-size: 16px;
   line-height: 1.5;
   font-weight: 500;
@@ -51,6 +52,7 @@ button {
 
 button:hover {
   background-color: #6c8cff;
+  cursor: pointer;
 }
 
 .loader {

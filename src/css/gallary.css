@@ -27,7 +27,6 @@
 .gallery-item > a {
   display: block;
   height: 152px;
-  /*overflow: hidden;*/
 }
 
 .gallery-image:hover {
@@ -50,4 +49,15 @@
   text-align: center;
   padding: 4px 20px;
   background-color: #fff;
+}
+
+.loadMoreButton {
+  display: none;
+}
+
+.loadMoreButton.isActive {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 12px auto;
 }
